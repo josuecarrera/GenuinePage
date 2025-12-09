@@ -19,7 +19,7 @@ const Hero = () => {
                     <div className='text-base font-semibold text-gray-700 dark:text-gray-300 mt-6 flex items-center space-x-6'>
                         <span>Popular Search: </span>
                         <span className='text-sm text-gray-700 dark:text-gray-300 font-light'>
-                            Designer, Developer, Web, Ios
+                            Designer, Developer, Web, Ios, Android
                         </span>
                     </div>
                 </div>
